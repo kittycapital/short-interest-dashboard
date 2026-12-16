@@ -6267,8 +6267,13 @@
     },
     {
       "date": "2026-12-15",
-      "close": NaN,
-      "volume": 71630105
+      "close": 2.58,
+      "volume": 71667400
+    },
+    {
+      "date": "2026-12-16",
+      "close": 2.54,
+      "volume": 14190700
     }
   ],
   "short_volume": [
