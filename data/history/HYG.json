@@ -2,8 +2,8 @@
   "price": [
     {
       "date": "2021-12-16",
-      "close": 65.15,
-      "volume": 27374000
+      "close": NaN,
+      "volume": 0
     },
     {
       "date": "2021-12-17",
@@ -6272,8 +6272,8 @@
     },
     {
       "date": "2026-12-16",
-      "close": 75.95,
-      "volume": 15075635
+      "close": 76.08,
+      "volume": 42331300
     }
   ],
   "short_volume": [
